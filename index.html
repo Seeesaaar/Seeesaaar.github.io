@@ -7,9 +7,9 @@
   <title>YOUR NAME — Personal Website</title>
   <style>
     :root{--bg:#f7f7f4;--paper:#fff;--ink:#20211f;--muted:#777970;--line:#e7e7e1;--accent:#66745d;--soft:#edf0e9}
-    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
     body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP",sans-serif;line-height:1.7}
-    a{color:inherit;text-decoration:none} button{font:inherit}
+    a{color:inherit;text-decoration:none}button{font:inherit}
     .wrap{width:min(1040px,calc(100% - 40px));margin:auto}
     header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
     .logo{font-size:14px;font-weight:750;letter-spacing:.12em}.nav{display:flex;gap:26px;font-size:13px;color:var(--muted)}
@@ -20,8 +20,7 @@
     .lead{max-width:520px;color:var(--muted);font-size:15px}
     .hero-art{aspect-ratio:1/1;border-radius:50%;background:linear-gradient(145deg,#e5e9df,#cbd4c2);display:grid;place-items:center;position:relative;overflow:hidden}
     .hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.75);border-radius:50%;width:75%;height:75%}
-    .hero-art:after{width:48%;height:48%}
-    .sun{width:35%;height:35%;border-radius:50%;background:#f8f6ed;box-shadow:0 20px 60px #87937a55;z-index:1}
+    .hero-art:after{width:48%;height:48%}.sun{width:35%;height:35%;border-radius:50%;background:#f8f6ed;box-shadow:0 20px 60px #87937a55;z-index:1}
     .section{padding:62px 0;border-top:1px solid var(--line)}
     .section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:28px}
     h2{font-size:25px;letter-spacing:-.035em;margin:5px 0 0}.section-note{font-size:12px;color:var(--muted)}
@@ -34,14 +33,26 @@
     .text-link{font-size:12px;font-weight:700;color:var(--accent);margin-top:20px;display:inline-block}
     .contact{background:#ecefe8;border-radius:16px;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:20px}
     .contact p{color:var(--muted);font-size:13px;margin:5px 0 0}.button{border:0;background:var(--ink);color:white;padding:12px 18px;border-radius:99px;font-size:12px;cursor:pointer}
-    footer{padding:28px 0 40px;color:var(--muted);font-size:11px;display:flex;justify-content:space-between}
+    footer{padding:30px 0 38px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:22px}
+    .footer-brand{font-size:12px;font-weight:750;letter-spacing:.12em}
+    .footer-copy{display:block;margin-top:4px;color:var(--muted);font-size:10px;letter-spacing:.06em}
+    .social-links{display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+    .social-link{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.55);color:var(--muted);font-size:12px;transition:background .2s,color .2s,border-color .2s}
+    .social-link:hover{background:var(--soft);color:var(--accent);border-color:#d5ddcf}
+    .social-link svg{width:16px;height:16px;flex:none;fill:currentColor}
     .game-area{margin-top:16px;background:var(--bg);border-radius:10px;padding:16px;display:none}
     .game-area.open{display:block}.score{font-size:24px;font-weight:700;margin:8px 0}
     .game-actions{display:flex;gap:8px;flex-wrap:wrap}.game-actions button{border:1px solid var(--line);background:white;border-radius:8px;padding:9px 13px;cursor:pointer;font-size:12px}
     .game-actions button.primary{background:var(--accent);color:white;border-color:var(--accent)}
     #reactionTarget{width:100%;height:90px;border:0;border-radius:9px;background:#e5e8e0;color:#596450;font-weight:700;cursor:pointer;margin-top:10px}
     #reactionTarget.ready{background:#7d986c;color:white}
-    @media(max-width:700px){.wrap{width:min(100% - 28px,540px)}header{height:64px}.nav{gap:14px;font-size:11px}.hero{padding:68px 0 56px;grid-template-columns:1fr;gap:32px}.hero-art{width:62%;margin:auto}.about-grid{grid-template-columns:1fr;gap:22px}.games{grid-template-columns:1fr}.section{padding:46px 0}.contact{align-items:flex-start;flex-direction:column}footer{gap:10px;flex-direction:column}}
+    @media(max-width:700px){
+      .wrap{width:min(100% - 28px,540px)}header{height:64px}.nav{gap:14px;font-size:11px}
+      .hero{padding:68px 0 56px;grid-template-columns:1fr;gap:32px}.hero-art{width:62%;margin:auto}
+      .about-grid{grid-template-columns:1fr;gap:22px}.games{grid-template-columns:1fr}.section{padding:46px 0}
+      .contact{align-items:flex-start;flex-direction:column}
+      footer{align-items:flex-start;flex-direction:column}.social-links{justify-content:flex-start}
+    }
   </style>
 </head>
 <body>
@@ -89,8 +100,32 @@
         <div class="contact"><div><div class="eyebrow">03 / CONTACT</div><h2 style="font-size:21px">また遊びに来てね。</h2><p>このサイトは少しずつ更新していきます。</p></div><a class="button" href="mailto:hello@example.com">MAIL ME ↗</a></div>
       </section>
     </main>
-    <footer><span>© <span id="year"></span> YOUR NAME</span><span>MADE WITH CURIOSITY.</span></footer>
+
+    <footer>
+      <div>
+        <div class="footer-brand">YOUR NAME<span style="color:var(--accent)">.</span></div>
+        <span class="footer-copy">© <span id="year"></span> YOUR NAME. ALL RIGHTS RESERVED.</span>
+      </div>
+      <nav class="social-links" aria-label="SNSリンク">
+        <!-- XのURLを自分のアカウントURLに変更してください -->
+        <a class="social-link" href="https://x.com/YOUR_ID" target="_blank" rel="noopener noreferrer" aria-label="X（新しいタブで開く）">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.78 7.75L23.2 22h-6.25l-4.9-7.44L5.54 22H2.4l7.25-8.29L1.8 2h6.4l4.43 6.77L18.9 2Zm-1.1 18h1.73L7.27 3.89H5.41L17.8 20Z"/></svg>
+          <span>X</span>
+        </a>
+        <!-- GitHubのURLを自分のプロフィールURLに変更してください -->
+        <a class="social-link" href="https://github.com/YOUR_ID" target="_blank" rel="noopener noreferrer" aria-label="GitHub（新しいタブで開く）">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.78 2.05 3.36 1.46.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <!-- その他のSNS・サイトのURLと表示名を変更してください -->
+        <a class="social-link" href="https://example.com" target="_blank" rel="noopener noreferrer" aria-label="その他のリンク（新しいタブで開く）">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3ZM5 5h6v2H5v12h12v-6h2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/></svg>
+          <span>Other</span>
+        </a>
+      </nav>
+    </footer>
   </div>
+
   <script>
     function toggleGame(id){setTimeout(()=>document.getElementById(id).classList.add('open'),0)}
     let points=0;const pointsEl=document.getElementById('points');
