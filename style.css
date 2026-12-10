@@ -84,23 +84,32 @@
   color: #888;
 }
 
-.social-links {
-  display: flex;
-  align-items: center;
-  gap: 28px;
-}
 
 .social-link {
   display: inline-flex;
   align-items: center;
   gap: 6px;
 
-  color: #aaa;
+  color: #f5f5f5;
   font-size: 13px;
+  font-weight: 600;
   text-decoration: none;
 
   transition: color .3s ease,
               transform .3s ease;
+}
+
+.social-link:hover {
+  color: var(--accent, #a99cff);
+  transform: translateY(-3px);
+}
+
+.social-link:visited {
+  color: #f5f5f5;
+}
+
+.social-link:hover:visited {
+  color: var(--accent, #a99cff);
 }
 
 .social-link:hover {
