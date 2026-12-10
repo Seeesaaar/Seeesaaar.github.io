@@ -101,29 +101,7 @@
       </section>
     </main>
 
-    <footer>
-      <div>
-        <div class="footer-brand">YOUR NAME<span style="color:var(--accent)">.</span></div>
-        <span class="footer-copy">© <span id="year"></span> Seeesaaar ALL RIGHTS RESERVED.</span>
-      </div>
-      <nav class="social-links" aria-label="SNSリンク">
-         <!-- その他のSNS・サイトのURLと表示名を変更してください -->
-        <a class="social-link" href="https://hoyolab.com/accountCenter/postList?id=398413616" target="_blank" rel="noopener noreferrer" aria-label="その他のリンク（新しいタブで開く）">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3ZM5 5h6v2H5v12h12v-6h2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/></svg>
-          <span>HoYoLAB</span>
-        </a>
-        <!-- XのURLを自分のアカウントURLに変更してください -->
-        <a class="social-link" href="https://x.com/Traintionary" target="_blank" rel="noopener noreferrer" aria-label="X（新しいタブで開く）">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.78 7.75L23.2 22h-6.25l-4.9-7.44L5.54 22H2.4l7.25-8.29L1.8 2h6.4l4.43 6.77L18.9 2Zm-1.1 18h1.73L7.27 3.89H5.41L17.8 20Z"/></svg>
-          <span>X</span>
-        </a>
-        <!-- GitHubのURLを自分のプロフィールURLに変更してください -->
-        <a class="social-link" href="https://github.com/Seeesaaar" target="_blank" rel="noopener noreferrer" aria-label="GitHub（新しいタブで開く）">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.78 2.05 3.36 1.46.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
-          <span>GitHub</span>
-        </a>
-      </nav>
-    </footer>
+    
   </div>
 
   <script>
@@ -141,4 +119,53 @@
     document.getElementById('year').textContent=new Date().getFullYear();
   </script>
 </body>
+
+
+<footer class="site-footer">
+  <div class="footer-inner">
+
+    <div class="footer-info">
+      <div class="footer-brand">
+        Seeesaaar<span>.</span>
+      </div>
+      <p class="footer-copy">
+        © <span id="year"></span> Seeesaaar. ALL RIGHTS RESERVED.
+      </p>
+    </div>
+
+    <nav class="social-links" aria-label="SNSリンク">
+
+      <a class="social-link"
+         href="https://hoyolab.com/accountCenter/postList?id=398413616"
+         target="_blank"
+         rel="noopener noreferrer">
+        <span>HoYoLAB</span>
+        <span class="external-icon">↗</span>
+      </a>
+
+      <a class="social-link"
+         href="https://x.com/Traintionary"
+         target="_blank"
+         rel="noopener noreferrer">
+        <span>X</span>
+        <span class="external-icon">↗</span>
+      </a>
+
+      <a class="social-link"
+         href="https://github.com/Seeesaaar"
+         target="_blank"
+         rel="noopener noreferrer">
+        <span>GitHub</span>
+        <span class="external-icon">↗</span>
+      </a>
+
+    </nav>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
 </html>
